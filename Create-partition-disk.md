@@ -1,0 +1,1 @@
+- [x] [NIUBI Partition Editor Free Edition](https://www.hdd-tool.com/index.html) Windows. Aplication is very good 
